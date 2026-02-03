@@ -1,0 +1,316 @@
+/*global*/
+
+/*
+ background-image: url("../image/s3.png");
+    -o-background-size: cover;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+*/
+body{
+margin:0;
+    padding:0;
+    font-family: tahoma,sans-serif;
+}
+.container{
+    width:1200px;
+    margin: 0 auto;
+}
+.clearfix{
+    clear: both;
+}
+
+header{
+   background-image: url("../image/s3.png");
+    -o-background-size: cover;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+   height:550px;
+    
+    position: relative;
+}
+
+    
+
+
+header .trans{
+    background-color: rgba(168, 138, 170, 0.7);
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom: 0;
+}
+nav {
+   color:#fff;
+    padding:15px 0;
+   
+}
+nav a{
+    float: right;
+    display: inline-block;
+    margin-left: 20px;
+    line-height: 30px;
+}
+
+
+nav a:hover{
+    
+background-color: cornflowerblue;
+}
+header .trans .container .left{
+    margin-top: 80px;
+    color:white;
+    width:55%;
+    margin-right: 2%;
+     display: inline-block;
+    
+}
+header .trans .container .left h1{
+    text-transform: uppercase;
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: 0;
+}
+header .trans .container .left button{
+    width:120px;
+    background-color: #ffb836;
+    color:#fff;
+    padding:5px 10px;
+    border: none;
+    text-transform: capitalize;
+}
+
+
+/* secondsection */
+.secondsectio{
+    height:500px;
+    margin-bottom: 50px;
+}
+.secondsection .container h2{
+    text-align: center;
+    margin-top:50px;
+    text-transform: capitalize;
+}
+.secondsection .container p{
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 50px;
+    font-size: 13px;
+    color:#888;
+    
+}
+
+.secondsection .container .info{
+    text-align: justify;
+    background-color:#f8f2f2;
+    padding: 30px 15px;
+    margin-bottom: 25px;
+    margin-left: 2%;
+    width:28%;
+    border-radius: 10px;
+    float: left;
+}
+.secondsection .container .info:nth-of-type(3),
+.secondsection .container .info:nth-of-type(3){
+    margin-right: 0;
+    
+}
+.secondsection .container .info i,
+.secondsection .container .info h3{
+    display:inline;
+}
+.secondsection .container .info i{
+    margin-right:10px;
+    color:#888;
+}
+.secondsection .container .info h3{
+   
+   text-transform: capitalize;
+}
+.secondsection .container .info p{
+    color:#888;
+    line-height: 1.5;
+}
+/* end secondsection */
+
+.thirdsection{
+    margin:70px 50px;
+}
+.thirdsection img{
+    border-radius: 5px;
+    
+    width:600px;
+    height: 350px;
+}
+.thirdsection .inthirdsection{
+    float: right;
+    margin-right: 100px;
+}
+.thirdsection .inthirdsection h3 {
+    text-transform: capitalize;
+    
+    font-size:30px;
+   
+}
+.thirdsection .inthirdsection p{
+    color:#888;
+    line-height: 1.5;
+    
+}
+
+.thirdsection .inthirdsection button {
+    
+    width:100px;
+    background-color: #ffb836;
+    color:#fff;
+    padding:7px 10px;
+    border: none;
+    text-transform: capitalize;
+    
+}
+/* fourth section */
+.fourthsection{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.fourthsection .container h2,p {
+    
+    text-align: center;
+    
+}
+.fourthsection .container img{
+    
+    float:right;
+}
+.fourthsection .container .infourthsection {
+    float:left;
+}
+.fourthsection .container .infourthsection span {
+    
+    display:block;
+   line-height: 1.5;
+    
+}
+.fourthsection .container .infourthsection{
+    padding: 50px 1px;
+    text-transform:lowercase;
+}
+.fourthsection .container .infourthsection button{
+    color:white;
+    background-color: black;
+    padding:12px 15px;
+    margin-top:30px;
+    width:250px;
+    border:none;
+    text-transform:uppercase;
+    
+}
+.fifthsection{
+     background-image: url("../image/callaction-bg.jpg");
+     background-size: cover;
+     -o-background-size: cover;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+   height:300px;
+    margin-bottom: 50px;
+    position:relative;
+    
+}
+.fifthsection .trans{
+     background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom: 0;
+    
+    
+}
+.fifthsection .trans h2 {
+    color:white;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin-top: 50px;
+    font-size: 30px;
+        
+}
+.fifthsection .trans p {
+    color:white;
+    text-align: center;
+    margin-bottom: 50px;
+  
+}
+.fifthsection .trans span {
+    color: #ffb836;
+    border: 1px solid  #ffb836;
+    padding: 7px 25px;
+    text-transform: uppercase;
+    
+    margin-left: 520px;
+    
+    
+}
+/* six section */
+.sixsection{
+    margin-bottom: 50px;
+}
+.sixsection .container .images div {
+    
+    margin-left: 30px;
+    float: left;
+}
+.sixsection .container h2{
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: bold;
+    font-size: 35px;
+        
+    
+    
+}
+.sixsection .container p{
+    margin-bottom: 100px;
+}
+.sixsection .container .images div img{
+    margin-bottom: 30px;
+    
+    display:block;
+}
+.sixsection .container .images span {
+    padding: 3px 13px;
+    color:white;
+    background-color: black;
+   
+    
+    
+}
+.sixsection .container .; p{
+    text-align: justify;
+}
+
+
+/* end six section */
+footer{
+ 
+    background-color: #00001a;
+    
+    height: 500px;
+}
+footer div{
+    float: left;
+    color:white;
+    padding: 75px 75px;
+}
+footer a {
+    display: block;
+    margin-bottom: 15px;
+}
+footer p{
+    color:white;
+    text-align: center;
+}
+
+
